@@ -1,2 +1,2 @@
 # myrepo
-Analysis of stuff
+Shared R code
